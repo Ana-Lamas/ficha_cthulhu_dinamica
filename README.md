@@ -52,3 +52,24 @@ Organização padrão para aplicações Flask:
     ├── style.css
     ├── script.js
     └── images/        # Texturas e assets
+
+    ## 🔧 Como Rodar Localmente
+
+Siga os passos abaixo para testar o projeto em sua máquina:
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/SEU-USUARIO/NOME-DO-REPO.git](https://github.com/SEU-USUARIO/NOME-DO-REPO.git)
+   cd NOME-DO-REPO
+
+2. **Instale as dependências:**
+Certifique-se de ter o Python instalado.
+    ```bash
+    pip install flask
+
+3. **Execute o servidor:**
+    ```bash
+    python app.py
+
+4: **Acesse:**
+Abra seu navegador e vá para http://127.0.0.1:5000.
