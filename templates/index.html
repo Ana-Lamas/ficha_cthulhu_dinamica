@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha Cthulhu - Grimório Web</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Special+Elite&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+
+    <main class="ficha-container">
+        <header>
+            <h1>Dossiê do Investigador</h1>
+            
+            <div class="dados-pessoais">
+                <div class="input-group">
+                    <label>Nome:</label>
+                    <input type="text" id="nome" placeholder="Nome do personagem">
+                </div>
+                <div class="input-group">
+                    <label>Ocupação:</label>
+                    <input type="text" id="ocupacao">
+                </div>
+                <div class="input-group">
+                    <label>Jogador:</label>
+                    <input type="text" id="jogador">
+                </div>
+            </div>
+        </header>
+
+        <hr>
+
+        <section class="grid-atributos">
+            <h2>Características</h2>
+            
+            <div class="atributo-box">
+                <span class="label">FOR</span>
+                <input type="number" id="for" class="valor-grande" placeholder="00">
+                <div class="subs">
+                    <small class="metade">--</small>
+                    <small class="quinto">--</small>
+                </div>
+            </div>
+
+            <div class="atributo-box">
+                <span class="label">DES</span>
+                <input type="number" id="des" class="valor-grande" placeholder="00">
+                <div class="subs">
+                    <small class="metade">--</small>
+                    <small class="quinto">--</small>
+                </div>
+            </div>
+            
+            <div class="atributo-box">
+                <span class="label">POD</span>
+                <input type="number" id="pod" class="valor-grande" placeholder="00">
+                <div class="subs">
+                    <small class="metade">--</small>
+                    <small class="quinto">--</small>
+                </div>
+            </div>
+
+            <div class="atributo-box">
+                <span class="label">CON</span>
+                <input type="number" id="con" class="valor-grande" placeholder="00">
+                <div class="subs">
+                    <small class="metade">--</small>
+                    <small class="quinto">--</small>
+                </div>
+            </div>
+
+            <div class="atributo-box">
+                <span class="label">APA</span>
+                <input type="number" id="apa" class="valor-grande" placeholder="00">
+                <div class="subs">
+                    <small class="metade">--</small>
+                    <small class="quinto">--</small>
+                </div>
+            </div>
+
+            <div class="atributo-box">
+                <span class="label">EDU</span>
+                <input type="number" id="edu" class="valor-grande" placeholder="00">
+                <div class="subs">
+                    <small class="metade">--</small>
+                    <small class="quinto">--</small>
+                </div>
+            </div>
+            
+            <div class="atributo-box">
+                <span class="label">TAM</span>
+                <input type="number" id="tam" class="valor-grande" placeholder="00">
+                <div class="subs">
+                    <small class="metade">--</small>
+                    <small class="quinto">--</small>
+                </div>
+            </div>
+
+            <div class="atributo-box">
+                <span class="label">INT</span>
+                <input type="number" id="int" class="valor-grande" placeholder="00">
+                <div class="subs">
+                    <small class="metade">--</small>
+                    <small class="quinto">--</small>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Perícias</h2>
+            <div class="grid-pericias">
+                
+                <div class="pericia-item">
+                    <label>Antropologia (01%)</label>
+                    <input type="number" id="skill_antropologia">
+                </div>
+                <div class="pericia-item">
+                    <label>Armas de Fogo (Rifles) (25%)</label>
+                    <input type="number" id="skill_rifles">
+                </div>
+                <div class="pericia-item">
+                    <label>Armas de Fogo (Pistolas) (20%)</label>
+                    <input type="number" id="skill_pistolas">
+                </div>
+                <div class="pericia-item">
+                    <label>Arqueologia (01%)</label>
+                    <input type="number" id="skill_arqueologia">
+                </div>
+                <div class="pericia-item">
+                    <label>Arremessar (20%)</label>
+                    <input type="number" id="skill_arremessar">
+                </div>
+                <div class="pericia-item">
+                    <label>Arte/Ofício (05%)</label>
+                    <input type="number" id="skill_arte">
+                </div>
+                <div class="pericia-item">
+                    <label>Avaliação (05%)</label>
+                    <input type="number" id="skill_avaliacao">
+                </div>
+                <div class="pericia-item">
+                    <label>Cavalgar (05%)</label>
+                    <input type="number" id="skill_cavalgar">
+                </div>
+                <div class="pericia-item">
+                    <label>Charme (15%)</label>
+                    <input type="number" id="skill_charme">
+                </div>
+                <div class="pericia-item">
+                    <label>Chaveiro (01%)</label>
+                    <input type="number" id="skill_chaveiro">
+                </div>
+                <div class="pericia-item">
+                    <label>Ciência (01%)</label>
+                    <input type="number" id="skill_ciencia">
+                </div>
+                <div class="pericia-item">
+                    <label>Consertos Elétricos (10%)</label>
+                    <input type="number" id="skill_eletrica">
+                </div>
+                <div class="pericia-item">
+                    <label>Consertos Mec. (10%)</label>
+                    <input type="number" id="skill_mecanica">
+                </div>
+                <div class="pericia-item">
+                    <label>Contabilidade (05%)</label>
+                    <input type="number" id="skill_contabilidade">
+                </div>
+                <div class="pericia-item">
+                    <label>Direito (05%)</label>
+                    <input type="number" id="skill_direito">
+                </div>
+                <div class="pericia-item">
+                    <label>Dirigir Auto (20%)</label>
+                    <input type="number" id="skill_dirigir">
+                </div>
+                <div class="pericia-item">
+                    <label>Disfarces (05%)</label>
+                    <input type="number" id="skill_disfarces">
+                </div>
+                <div class="pericia-item">
+                    <label>Encontrar (25%)</label>
+                    <input type="number" id="skill_encontrar">
+                </div>
+                <div class="pericia-item">
+                    <label>Escutar (20%)</label>
+                    <input type="number" id="skill_escutar">
+                </div>
+                <div class="pericia-item">
+                    <label>Escalar (20%)</label>
+                    <input type="number" id="skill_escalar">
+                </div>
+                <div class="pericia-item">
+                    <label>Esquivar (Meia DES)</label>
+                    <input type="number" id="skill_esquiva">
+                </div>
+                <div class="pericia-item">
+                    <label>Lábia (05%)</label>
+                    <input type="number" id="skill_labia">
+                </div>
+                <div class="pericia-item">
+                    <label>Intimidação (15%)</label>
+                    <input type="number" id="skill_intimidacao">
+                </div>
+                <div class="pericia-item">
+                    <label>História (05%)</label>
+                    <input type="number" id="skill_historia">
+                </div>
+                <div class="pericia-item">
+                    <label>Furtividade (20%)</label>
+                    <input type="number" id="skill_furtividade">
+                </div>
+                <div class="pericia-item">
+                    <label>Língua Nativa (EDU)</label>
+                    <input type="number" id="skill_lingua_nativa">
+                </div>
+                <div class="pericia-item">
+                    <label>Língua Outra (01%)</label>
+                    <input type="number" id="skill_lingua_outra">
+                </div>
+                <div class="pericia-item">
+                    <label>Lutar (Briga) (25%)</label>
+                    <input type="number" id="skill_briga">
+                </div>
+                <div class="pericia-item">
+                    <label>Medicina (01%)</label>
+                    <input type="number" id="skill_medicina">
+                </div>
+                <div class="pericia-item">
+                    <label>Mythos de Cthulhu (00%)</label>
+                    <input type="number" id="skill_mythos">
+                </div>
+                <div class="pericia-item">
+                    <label>Mundo Natural (10%)</label>
+                    <input type="number" id="skill_natureza">
+                </div>
+                <div class="pericia-item">
+                    <label>Natação (20%)</label>
+                    <input type="number" id="skill_natacao">
+                </div>
+                <div class="pericia-item">
+                    <label>Navegação (10%)</label>
+                    <input type="number" id="skill_navegacao">
+                </div>
+                <div class="pericia-item">
+                    <label>Nível de Crédito (00%)</label>
+                    <input type="number" id="skill_credito">
+                </div>
+                <div class="pericia-item">
+                    <label>Ocultismo (05%)</label>
+                    <input type="number" id="skill_ocultismo">
+                </div>
+                <div class="pericia-item">
+                    <label>Op. Maquinário (01%)</label>
+                    <input type="number" id="skill_maquinario">
+                </div>
+                <div class="pericia-item">
+                    <label>Persuasão (10%)</label>
+                    <input type="number" id="skill_persuasao">
+                </div>
+                <div class="pericia-item">
+                    <label>Pilotar (01%)</label>
+                    <input type="number" id="skill_pilotar">
+                </div>
+                <div class="pericia-item">
+                    <label>Prestidigitação (10%)</label>
+                    <input type="number" id="skill_prestidigitacao">
+                </div>
+                <div class="pericia-item">
+                    <label>Primeiros Socorros (30%)</label>
+                    <input type="number" id="skill_socorros">
+                </div>
+                <div class="pericia-item">
+                    <label>Psicanálise (01%)</label>
+                    <input type="number" id="skill_psicanalise">
+                </div>
+                <div class="pericia-item">
+                    <label>Psicologia (10%)</label>
+                    <input type="number" id="skill_psicologia">
+                </div>
+                <div class="pericia-item">
+                    <label>Saltar (20%)</label>
+                    <input type="number" id="skill_saltar">
+                </div>
+                <div class="pericia-item">
+                    <label>Rastrear (10%)</label>
+                    <input type="number" id="skill_rastrear">
+                </div>
+                <div class="pericia-item">
+                    <label>Sobrevivência (10%)</label>
+                    <input type="number" id="skill_sobrevivencia">
+                </div>
+
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="status-vital">
+            <div class="status-box">
+                <label>❤️ Vida (PV)</label>
+                <div class="dupla-input">
+                    <input type="number" id="pv_atual" placeholder="Atual"> / 
+                    <input type="number" id="pv_max" placeholder="Max">
+                </div>
+            </div>
+            
+            <div class="status-box">
+                <label>🧠 Sanidade (SAN)</label>
+                <div class="dupla-input">
+                    <input type="number" id="san_atual" placeholder="Atual"> / 
+                    <input type="number" id="san_max" placeholder="Max">
+                </div>
+            </div>
+
+            <div class="status-box">
+                <label>🍀 Sorte</label>
+                <div class="dupla-input">
+                    <input type="number" id="sorte_atual" placeholder="Atual">
+                </div>
+            </div>
+            
+            <div class="status-box">
+                <label>✨ Magia (PM)</label>
+                <div class="dupla-input">
+                    <input type="number" id="pm_atual" placeholder="Atual"> / 
+                    <input type="number" id="pm_max" placeholder="Max">
+                </div>
+            </div>
+        </section>
+
+        <div class="actions">
+            <button onclick="salvarFicha()" class="btn-salvar">💾 Salvar no Grimório</button>
+            <button onclick="carregarFicha()" class="btn-carregar">📂 Carregar Ficha</button>
+            <p id="status-msg"></p>
+        </div>
+
+    </main>
+
+    <script src="../static/script.js"></script>
+</body>
+</html>
