@@ -60,7 +60,7 @@ Siga os passos abaixo para testar o projeto em sua máquina:
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/Ana-Lamas/ficha_cthulhu_dinamica.git](https://github.com/SEU-USUARIO/NOME-DO-REPO.git)
+   git clone [https://github.com/Ana-Lamas/ficha_cthulhu_dinamica.git]
    cd ficha_cthulhu_dinamica
 
 2. **Instale as dependências:**
