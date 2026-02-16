@@ -72,5 +72,11 @@ Certifique-se de ter o Python instalado.
     ```bash
     python app.py
 
-4: **Acesse:**
+4. **Acesse:**
 Abra seu navegador e vá para http://127.0.0.1:5000.
+
+## 📜 Licença e Direitos
+Este é um projeto de fã, sem fins lucrativos, criado para fins de estudo de programação.
+Call of Cthulhu é uma marca registrada da Chaosium Inc.
+
+Desenvolvido com ❤️ e 🧠 por Ana Caroline Lamas Rosa Corteletti
