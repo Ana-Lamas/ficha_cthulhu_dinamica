@@ -30,6 +30,22 @@
                     <label>Jogador:</label>
                     <input type="text" id="jogador">
                 </div>
+                <div class="input-group">
+                    <label>Idade:</label>
+                    <input type="number" id="idade" placeholder="Ex: 34" min="15" max="90">
+                </div>
+                <div class="input-group">
+                    <label>Sexo:</label>
+                    <input type="text" id="sexo" placeholder="Ex: Masculino">
+                </div>
+                <div class="input-group">
+                    <label>Nascimento:</label>
+                    <input type="text" id="local_nascimento" placeholder="Cidade / País de origem">
+                </div>
+                <div class="input-group">
+                    <label>Residência:</label>
+                    <input type="text" id="residencia" placeholder="Onde mora atualmente">
+                </div>
             </div>
         </header>
 
@@ -108,6 +124,32 @@
                     <small class="metade">--</small>
                     <small class="quinto">--</small>
                 </div>
+            </div>
+        </section>
+
+        <!-- ATRIBUTOS DERIVADOS -->
+        <section class="atributos-derivados">
+            <h2>Atributos Derivados</h2>
+            <div class="derivados-grid">
+
+                <div class="derivado-box">
+                    <span class="derivado-label">Bônus de Dano</span>
+                    <input type="text" id="bonus_dano" class="derivado-valor" placeholder="--" readonly>
+                    <small class="derivado-hint">Calculado por FOR + TAM</small>
+                </div>
+
+                <div class="derivado-box">
+                    <span class="derivado-label">Build</span>
+                    <input type="text" id="build" class="derivado-valor" placeholder="--" readonly>
+                    <small class="derivado-hint">Calculado por FOR + TAM</small>
+                </div>
+
+                <div class="derivado-box">
+                    <span class="derivado-label">Movimento</span>
+                    <input type="text" id="movimento" class="derivado-valor" placeholder="--" readonly>
+                    <small class="derivado-hint">FOR e DES vs. TAM + Idade</small>
+                </div>
+
             </div>
         </section>
 
@@ -233,7 +275,7 @@
                     <label>Medicina (01%)</label>
                     <input type="number" id="skill_medicina">
                 </div>
-                <div class="pericia-item">
+                <div class="pericia-item mythos-item">
                     <label>Mythos de Cthulhu (00%)</label>
                     <input type="number" id="skill_mythos">
                 </div>
